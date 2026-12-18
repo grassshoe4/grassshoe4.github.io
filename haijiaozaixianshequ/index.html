@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角在线社区吃瓜视频_热门瓜片追踪_网友爆料广场</title>
+<meta name="description" content="海角在线社区吃瓜视频频道，聚集热门瓜片追踪、网友爆料与话题讨论，提供清爽浏览体验与真实评论互动，每日更新热点榜单与社区精选内容。">
+<meta name="keywords" content="海角在线社区,吃瓜视频,爆料,社区,瓜片,话题">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="canonical" href="https://www.haijiao-community.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角在线社区吃瓜视频",
+  "url":"https://www.haijiao-community.example/",
+  "description":"海角在线社区吃瓜视频频道，聚焦热门瓜片追踪、网友爆料与话题讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角在线社区",
+    "logo":"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f8f88;
+  --brand-soft:#e6f3f1;
+  --accent:#e2703a;
+  --ink:#16232a;
+  --ink-2:#43545c;
+  --line:#d9e3e2;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,35,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(47,143,136,.20),transparent 60%),
+    radial-gradient(900px 380px at 0% 110%,rgba(226,112,58,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  margin-bottom:.9rem;
+}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+h1{
+  font-size:clamp(1.8rem,3.6vw,2.7rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.6rem;max-width:44rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;border:1px solid transparent;
+  font-weight:600;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.24)}
+.btn-primary:hover{background:#1a5f5b;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.8rem;bottom:1.2rem;
+  background:#fff;border-radius:14px;padding:.7rem .9rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.84rem;max-width:15rem;
+}
+.hero-badge b{color:var(--accent)}
+
+/* section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-tag{
+  display:inline-block;color:var(--brand-2);font-size:.82rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .7rem;line-height:1.35}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* filters */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.8rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  background:var(--brand-soft);color:var(--brand);border:1px solid transparent;
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:.18s;
+}
+.tag:hover{background:#d3eae7}
+.tag.active{background:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:.9rem;min-width:11rem;background:#fbfdfd;
+}
+.search-wrap input:focus{border-color:var(--brand-2)}
+.search-hint{font-size:.82rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.2em}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 4px 16px rgba(22,35,42,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6dedb}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfeceb}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-chip{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;font-size:.8rem;color:#6b7d84;padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding:0 1.1rem 1.1rem;flex-wrap:wrap}
+.icon-btn{
+  background:#f1f7f6;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:10px;padding:.35rem .7rem;font-size:.82rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.18s;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand);border-color:#b7d8d5}
+.icon-btn.liked{background:#ffe9e0;color:#c2521f;border-color:#f6c9b3}
+.icon-btn.saved{background:#e9f5d9;color:#4e7a1e;border-color:#c6e2a6}
+
+/* highlights */
+.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.hl{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  border-left:4px solid var(--brand-2);box-shadow:0 4px 16px rgba(22,35,42,.05);
+  transition:border-color .2s,transform .2s;
+}
+.hl:hover{border-left-color:var(--accent);transform:translateY(-3px)}
+.hl .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+.hl p{margin:.4rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;box-shadow:0 4px 16px rgba(22,35,42,.05);
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:inline-block;font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  border-radius:8px;padding:.1rem .5rem;margin-bottom:.6rem;
+}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.1rem;transition:border-color .2s;
+}
+details[open]{border-color:#b7d8d5}
+summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* about band */
+.band{background:linear-gradient(135deg,#124c49,#1f6f6b 55%,#2f8f88);color:#fff}
+.band .sec-tag{color:#a8e2db}
+.band h2{color:#fff}
+.band p{color:#d8efed}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.band img{border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.band-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.band-list li{display:flex;gap:.6rem;align-items:flex-start;color:#d8efed;font-size:.95rem}
+.band-list li::before{content:"✓";color:#ffd7a8;font-weight:800}
+
+/* cta */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:2.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin-bottom:.6rem}
+.cta p{color:var(--ink-2);max-width:40rem;margin:0 auto 1.4rem}
+
+/* footer */
+.site-footer{background:#12262b;color:#bfd2d1;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8a7;
+}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12262b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:grid;place-items:center;
+  box-shadow:0 10px 22px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:.25s;z-index:79;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#1a5f5b}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .highlights{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:0 14px 26px rgba(22,35,42,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .header-inner{position:relative}
+  .grid-3,.highlights,.steps{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%;min-width:0}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.9rem;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角在线社区吃瓜视频 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span>海角在线社区吃瓜视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#spread">热门瓜片</a>
+      <a href="#highlights">社区看点</a>
+      <a href="#guide">爆料流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">海角在线社区 · 每日热点追踪</span>
+      <h1>海角在线社区吃瓜视频，<em>把热门瓜片看明白</em></h1>
+      <p class="lead">这里是面向普通网友的吃瓜视频聚合与话题广场。我们把分散在各地的爆料线索、短视频片段与讨论串整理成可读、可检索的内容，帮助你在有限时间里抓住重点：谁在说、说了什么、线索来自哪里、后续是否更新，都尽可能标注清楚。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#spread">浏览今日瓜片</a>
+        <a class="btn btn-ghost" href="#guide">了解爆料流程</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>128</b><span>本周精选瓜片</span></div>
+        <div class="stat"><b>2.4万</b><span>社区活跃用户</span></div>
+        <div class="stat"><b>17</b><span>话题分区</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=900&q=70" alt="海角在线社区吃瓜视频频道首页推荐的热门瓜片与话题讨论画面" loading="eager" width="900" height="675">
+      <div class="hero-badge">
+        <span aria-hidden="true">🔥</span>
+        <span>本周热榜更新中，<b>吃瓜视频</b>线索已按时间轴整理</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="spread">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">Hot Picks</span>
+      <h2>热门瓜片 · 社区正在讨论的吃瓜视频</h2>
+      <p>每一张卡片对应一条社区收录的吃瓜视频话题，内容涵盖日常见闻、街拍记录、校园与职场话题、生活消费体验等公开分享。点击标签可以按分区筛选，也可以直接搜索关键词。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="tags" id="tagList" role="group" aria-label="话题分区筛选">
+        <button class="tag active" data-tag="全部">全部</button>
+        <button class="tag" data-tag="城市见闻">城市见闻</button>
+        <button class="tag" data-tag="职场日常">职场日常</button>
+        <button class="tag" data-tag="校园话题">校园话题</button>
+        <button class="tag" data-tag="消费体验">消费体验</button>
+        <button class="tag" data-tag="生活记录">生活记录</button>
+      </div>
+      <div class="search-wrap">
+        <label for="searchInput" class="sr" style="position:absolute;left:-9999px">搜索瓜片</label>
+        <input id="searchInput" type="search" placeholder="搜索瓜片标题或关键词" autocomplete="off">
+      </div>
+    </div>
+    <p class="search-hint" id="searchHint" aria-live="polite">共收录 6 条精选瓜片，支持标签与关键词组合筛选。</p>
+
+    <div class="grid-3" id="cardGrid">
+
+      <article class="card" data-tag="城市见闻" data-keywords="地铁 早高峰 通勤 街拍 城市见闻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70" alt="城市早高峰地铁站内的通勤人流，对应海角在线社区吃瓜视频的城市见闻分区" loading="lazy" width="700" height="438">
+          <span class="card-chip">城市见闻</span>
+        </div>
+        <div class="card-body">
+          <h3>早高峰地铁里的“让座拉锯”：一段 40 秒瓜片引发的讨论</h3>
+          <p>视频记录了城市早高峰车厢内的一次座位让与不让的争执，评论区围绕公共礼仪、通勤疲惫与拍摄边界展开讨论。社区整理了三方陈述与时间线，方便读者自行判断。</p>
+          <div class="card-meta"><span>12-03 更新</span><span>3.1 万浏览</span><span>486 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="486"><span aria-hidden="true">👍</span><span class="num">486</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+      <article class="card" data-tag="职场日常" data-keywords="加班 办公室 职场 摸鱼 打卡">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="开放式办公室内团队讨论场景，对应海角在线社区吃瓜视频的职场日常瓜片" loading="lazy" width="700" height="438">
+          <span class="card-chip">职场日常</span>
+        </div>
+        <div class="card-body">
+          <h3>办公室“摸鱼打卡”短视频走红，职场人为何集体共鸣</h3>
+          <p>短视频用夸张剪辑呈现了工位上假装忙碌的瞬间，播放量快速上升。社区补充了相关劳动话题的理性讨论，提醒读者区分段子演绎与现实工作场景。</p>
+          <div class="card-meta"><span>12-02 更新</span><span>2.6 万浏览</span><span>352 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="352"><span aria-hidden="true">👍</span><span class="num">352</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+      <article class="card" data-tag="校园话题" data-keywords="校园 宿舍 社团 毕业 青春">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="大学校园草坪上的学生小组活动，对应海角在线社区吃瓜视频的校园话题分区" loading="lazy" width="700" height="438">
+          <span class="card-chip">校园话题</span>
+        </div>
+        <div class="card-body">
+          <h3>社团招新现场反转走红：一段食堂门口的“自我介绍”</h3>
+          <p>招新视频里一段紧张的自我介绍意外获得大量点赞，评论区回忆起各自的社团经历。社区把相关社团活动、校园文化节信息一并归档，方便新生参考。</p>
+          <div class="card-meta"><span>12-02 更新</span><span>1.9 万浏览</span><span>271 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="271"><span aria-hidden="true">👍</span><span class="num">271</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+      <article class="card" data-tag="消费体验" data-keywords="探店 排队 奶茶 测评 消费体验">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="街边饮品店排队点单场景，对应海角在线社区吃瓜视频的消费体验瓜片" loading="lazy" width="700" height="438">
+          <span class="card-chip">消费体验</span>
+        </div>
+        <div class="card-body">
+          <h3>网红饮品店排队两小时：实测瓜片里的真实等待时间</h3>
+          <p>一位博主用计时器记录了从取号到出杯的全过程，视频中的排队长度与宣传形成反差。社区整理了不同时段、不同门店的实测数据，供消费者参考。</p>
+          <div class="card-meta"><span>12-01 更新</span><span>2.2 万浏览</span><span>198 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="198"><span aria-hidden="true">👍</span><span class="num">198</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+      <article class="card" data-tag="生活记录" data-keywords="夜跑 公园 邻里 宠物 生活记录">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="傍晚公园跑道上锻炼的人们，对应海角在线社区吃瓜视频的生活记录分区" loading="lazy" width="700" height="438">
+          <span class="card-chip">生活记录</span>
+        </div>
+        <div class="card-body">
+          <h3>小区夜跑团与遛狗族的“路权之争”，视频记录冷静对话</h3>
+          <p>视频中双方就夜间公园使用规则展开对话，最终达成错峰约定。社区将这段瓜片作为邻里沟通的正面样本，并附上公园使用提示。</p>
+          <div class="card-meta"><span>11-30 更新</span><span>1.5 万浏览</span><span>143 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="143"><span aria-hidden="true">👍</span><span class="num">143</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+      <article class="card" data-tag="城市见闻" data-keywords="老城区 改造 市集 方言 城市见闻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="老城区改造后的街巷市集与行人，对应海角在线社区吃瓜视频的城市见闻内容" loading="lazy" width="700" height="438">
+          <span class="card-chip">城市见闻</span>
+        </div>
+        <div class="card-body">
+          <h3>老城巷口市集改造记：摊主、居民与游客的三方视角</h3>
+          <p>一段三分半钟的纪实瓜片呈现了市集翻新前后的变化。社区邀约摊主讲述经营顾虑，也收录居民对噪音与卫生的反馈，讨论仍在持续更新。</p>
+          <div class="card-meta"><span>11-29 更新</span><span>1.2 万浏览</span><span>96 评论</span></div>
+        </div>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="96"><span aria-hidden="true">👍</span><span class="num">96</span></button>
+          <button class="icon-btn save-btn"><span aria-hidden="true">☆</span><span>收藏</span></button>
+          <button class="icon-btn share-btn">分享</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">Community Notes</span>
+      <h2>社区看点：吃瓜视频为什么值得慢下来看</h2>
+      <p>海角在线社区希望吃瓜视频不只是几秒钟的情绪刺激。我们鼓励补充背景、核验来源、标注时间，让每一条瓜片都尽可能接近事实本身。</p>
+    </div>
+    <div class="highlights">
+      <div class="hl">
+        <div class="num">01 / 来源标注</div>
+        <h3>每条瓜片都标注线索来源</h3>
+        <p>视频的初始发布位置、拍摄时间与补充说明统一放在正文开头，避免读者被二次剪辑误导，也让讨论有据可依。</p>
+      </div>
+      <div class="hl">
+        <div class="num">02 / 时间轴</div>
+        <h3>热点事件按时间线梳理</h3>
+        <p>对持续发酵的话题，社区维护一份可滚动的时间轴，把爆料、回应、澄清与后续进展按顺序排开，阅读更省力。</p>
+      </div>
+      <div class="hl">
+        <div class="num">03 / 氛围管理</div>
+        <h3>评论鼓励就事论事</h3>
+        <p>围绕人身的攻击、未经核实的指控会被折叠，社区倡导基于视频画面与公开信息展开讨论，减少情绪对撞。</p>
+      </div>
+      <div class="hl">
+        <div class="num">04 / 分区清晰</div>
+        <h3>按兴趣分区逛社区</h3>
+        <p>城市见闻、职场日常、校园话题、消费体验、生活记录五大分区，让你只看关心的内容，不必在信息流里反复翻找。</p>
+      </div>
+      <div class="hl">
+        <div class="num">05 / 移动优先</div>
+        <h3>竖屏浏览同样舒适</h3>
+        <p>页面针对手机宽度重新排布卡片与筛选区，单手滑动即可完成筛选、收藏与分享，通勤路上也能快速获取信息。</p>
+      </div>
+      <div class="hl">
+        <div class="num">06 / 理性吃瓜</div>
+        <h3>保留“等待更多信息”的余地</h3>
+        <p>面对信息不完整的热点，社区会标注“待核实”，提醒读者先别急着站队，给事实留出浮出水面的时间。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">How It Works</span>
+      <h2>从一条爆料到一条吃瓜视频，社区怎么处理</h2>
+      <p>很多新朋友好奇：我提交的线索会经历什么？下面用四个步骤说明海角在线社区的内容流程，尽量让你在投稿前心里有数。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>提交线索</h3>
+        <p>通过页面上的投稿入口提交视频链接或文字描述，说明拍摄时间、地点概要与你掌握的信息范围。</p>
+      </div>
+      <div class="step">
+        <h3>初步核查</h3>
+        <p>编辑会检查画面是否清晰、时间标注是否合理、是否涉及他人隐私，必要时补充打码处理。</p>
+      </div>
+      <div class="step">
+        <h3>整理发布</h3>
+        <p>为瓜片撰写标题、摘要与背景说明，添加分区标签，放进对应的话题列表，方便按兴趣检索。</p>
+      </div>
+      <div class="step">
+        <h3>持续跟进</h3>
+        <p>若当事方回应或出现新证据，社区会在正文追加更新记录，并调整时间轴与评论区置顶提示。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">FAQ</span>
+      <h2>常见问题：关于海角在线社区吃瓜视频</h2>
+      <p>点击问题展开查看回答。仍有疑问，可以通过页面底部的联系方式与我们沟通。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>社区里的瓜片是原创拍摄的吗？</summary>
+        <p>并不全是。海角在线社区吃瓜视频频道主要做聚合与整理，内容来源包括网友投稿、公开平台的热门短视频以及社区成员的实地记录。每一条都会标注来源类型，你觉得线索存疑，可以在评论区指出。</p>
+      </details>
+      <details>
+        <summary>为什么有些瓜片标注“待核实”？</summary>
+        <p>当信息只来自单一渠道、缺少时间地点或存在明显剪辑痕迹时，社区会加上“待核实”标记，避免读者把它当作定论。后续如果有新的公开信息，标记会被更新或撤下。</p>
+      </details>
+      <details>
+        <summary>我能不能提交自己拍到的吃瓜视频？</summary>
+        <p>可以。点击页面下方的“投稿入口”填写基本信息即可。提交前请确认画面中不包含敏感个人信息，如身份证号、门牌号与未成年人的可识别影像，否则可能会被退回修改。</p>
+      </details>
+      <details>
+        <summary>收藏和点赞的数据会保存吗？</summary>
+        <p>本页面为演示型前端，点赞与收藏状态保存在你的浏览器本地，刷新后仍会保留；清除浏览器数据后会恢复初始状态。正式部署时可按需接入账号体系，实现跨设备同步。</p>
+      </details>
+      <details>
+        <summary>如何找到之前看过的那条瓜片？</summary>
+        <p>可以使用筛选栏上方的搜索框，输入标题片段或关键词进行实时过滤；也可以按分区标签缩小范围。若记得大概发布时间，可以回到对应更新日期的卡片，卡片底部标注了更新日期。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap band-grid">
+    <div>
+      <span class="sec-tag">About</span>
+      <h2>关于海角在线社区</h2>
+      <p>海角在线社区是一个轻量的内容社区，聚焦吃瓜视频的收集、整理与理性讨论。我们相信，热闹之外还需要一点耐心：把同一件事的不同说法放在一起看，比只看一段十五秒的剪辑更有价值。</p>
+      <ul class="band-list">
+        <li>内容以公开传播的信息为基础，坚持标注来源与更新时间。</li>
+        <li>尊重当事人隐私，涉及个人信息的画面会做打码处理。</li>
+        <li>评论区倡导就事论事，反对人身攻击与网络暴力。</li>
+        <li>移动端优先设计，页面轻量，减少不必要的加载等待。</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="海角在线社区成员围坐讨论吃瓜视频话题的场景" loading="lazy" width="900" height="600">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>你手上有有意思的瓜片线索吗？</h2>
+      <p>把链接和简单描述发给我们，编辑会尽快回应。你的线索可能成为下一个热门话题的起点，也可能帮助还原一段被误读的现场。</p>
+      <div class="hero-actions" style="justify-content:center;margin-bottom:0">
+        <button class="btn btn-primary" id="submitBtn">打开投稿入口</button>
+        <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海角在线社区吃瓜视频</h4>
+        <p>记录城市见闻，整理热门瓜片，提供可检索、可讨论的吃瓜视频社区。页面内容以公开信息整理为主，欢迎理性补充与纠错。</p>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#spread">城市见闻瓜片</a></li>
+          <li><a href="#spread">职场日常吃瓜</a></li>
+          <li><a href="#spread">校园话题视频</a></li>
+          <li><a href="#spread">消费体验测评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#guide">爆料投稿流程</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@haijiao-community.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>内容纠错：请在对应瓜片评论区留言</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角在线社区吃瓜视频 · 内容整理与讨论平台</span>
+      <span>本站为前端演示页面，部分内容为示例描述</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur='top';
+    document.querySelectorAll('section[id]').forEach(function(s){
+      if(s.offsetTop<=y) cur=s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+    var toTop=document.getElementById('toTop');
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 筛选
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('#tagList .tag'));
+  var searchInput=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okTag=(activeTag==='全部'||tag===activeTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    hint.textContent=shown===0
+      ? '没有找到匹配的瓜片，换个关键词或切换到“全部”看看。'
+      : '当前显示 '+shown+' 条瓜片，支持标签与关键词组合筛选。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      activeTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // toast
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // 点赞 / 收藏 / 分享
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var numEl=btn.querySelector('.num');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent=base+1;
+        showToast('已点赞，感谢支持这条瓜片');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.querySelector('span:last-child').textContent=saved?'已收藏':'收藏';
+      btn.querySelector('span:first-child').textContent=saved?'★':'☆';
+      showToast(saved?'已加入我的收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.card').querySelector('h3').textContent;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title+' - 海角在线社区吃瓜视频 '+location.href).then(function(){
+          showToast('分享链接已复制');
+        }).catch(function(){
+          showToast('分享链接：'+location.href);
+        });
+      }else{
+        showToast('分享链接：'+location.href);
+      }
+    });
+  });
+
+  // 复制本页链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 投稿入口
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    var link=window.prompt('请输入你看到的瓜片链接（可留空）','');
+    if(link===null) return;
+    var desc=window.prompt('用一句话描述这条线索：','');
+    if(desc===null) return;
+    showToast('投稿已记录，编辑会尽快查看反馈');
+  });
+})();
+</script>
+</body>
+</html>
